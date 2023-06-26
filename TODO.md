@@ -1,2 +1,6 @@
 - weights on docusign pallet
 - tests on docusign pallet
+- Basic UI
+- signin with Polkadot.js
+- List of Documents -> Edit/Delete/Sign/Forward
+- New Document -> Empty/Templates/Upload
